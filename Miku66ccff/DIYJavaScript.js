@@ -1,4 +1,4 @@
-<script>
+
 (function () {
   const s = document.createElement('style');
   s.textContent = `
@@ -70,4 +70,3 @@
   `;
   document.head.appendChild(s);
 })();
-</script>
